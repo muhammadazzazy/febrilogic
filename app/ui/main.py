@@ -1,13 +1,12 @@
 import streamlit as st
+from config import FEBRILOGIC_LOGO, PAGES_TOML
 from st_pages import get_nav_from_toml
 
-from config import FEBRILOGIC_LOGO, PAGES_TOML
-
 st.set_page_config(
-    page_title='FebriLogic',
+    page_title="FebriLogic",
     page_icon=FEBRILOGIC_LOGO,
-    layout='wide',
-    initial_sidebar_state='expanded',
+    layout="wide",
+    initial_sidebar_state="expanded",
 )
 
 nav = get_nav_from_toml(PAGES_TOML)

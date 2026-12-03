@@ -1,4 +1,5 @@
 """Fetch diseases from the database with caching."""
+
 from functools import lru_cache
 
 from apis.db.database import SessionLocal

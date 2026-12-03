@@ -1,4 +1,5 @@
 """Fetch countries from the database with caching."""
+
 from functools import lru_cache
 
 from apis.db.database import SessionLocal
@@ -11,9 +12,9 @@ def fetch_countries() -> list[dict[str, str | int]]:
     with SessionLocal() as db:
         countries: list[dict[str, str | int]] = [
             {
-                'id': country.id,
-                'common_name': country.common_name,
-                'official_name': country.official_name
+                "id": country.id,
+                "common_name": country.common_name,
+                "official_name": country.official_name,
             }
             for country in db.query(Country).all()
         ]

@@ -1,4 +1,5 @@
 """Load symptom definitions from the database with caching."""
+
 from collections import defaultdict
 from functools import lru_cache
 
@@ -15,13 +16,15 @@ def fetch_symptom_categories() -> defaultdict[str, list[tuple[str, str]]]:
             .join(Symptom)
             .all()
         )
-    category_symptom_definition: defaultdict[str, list[
-        tuple[str, str]]] = defaultdict(list)
+    category_symptom_definition: defaultdict[str, list[tuple[str, str]]] = defaultdict(
+        list
+    )
     for category, symptom, definition in results:
         category_symptom_definition[category].append((symptom, definition))
     return category_symptom_definition
 
 
+@lru_cache(maxsize=1)
 def fetch_symptom_ids() -> dict[str, int]:
     """Get mapping between symptoms and their IDs stored in the database with caching."""
     with SessionLocal() as db:

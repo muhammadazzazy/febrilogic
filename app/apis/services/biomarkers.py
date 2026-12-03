@@ -1,4 +1,5 @@
 """Service to handle biomarker statistics."""
+
 from collections import defaultdict
 from functools import lru_cache
 
@@ -7,15 +8,15 @@ from pandas import DataFrame
 
 from apis.config import BIOMARKERS_RANGES_PATH
 from apis.db.database import SessionLocal
-from apis.models.model import Biomarker, biomarker_units, Unit
 from apis.models.biomarker import BiomarkerInfo
+from apis.models.model import Biomarker, Unit, biomarker_units
 
 
 @lru_cache(maxsize=1)
 def fetch_biomarker_stats() -> DataFrame:
     """Get cached biomarker statistics dataframe."""
     biomarker_df: DataFrame = pd.read_csv(BIOMARKERS_RANGES_PATH)
-    biomarker_df['disease'] = biomarker_df['disease'].astype(str).str.strip()
+    biomarker_df["disease"] = biomarker_df["disease"].astype(str).str.strip()
     return biomarker_df
 
 
@@ -27,18 +28,22 @@ def fetch_biomarkers() -> list[dict[str, str]]:
     biomarkers: list[dict[str, str]] = []
     for result in results:
         if result.name:
-            biomarkers.append({
-                'name': result.name,
-                'abbreviation': result.abbreviation,
-                'standard_unit': result.standard_unit,
-                'reference_range': result.reference_range
-            })
+            biomarkers.append(
+                {
+                    "name": result.name,
+                    "abbreviation": result.abbreviation,
+                    "standard_unit": result.standard_unit,
+                    "reference_range": result.reference_range,
+                }
+            )
         else:
-            biomarkers.append({
-                'abbreviation': result.abbreviation,
-                'standard_unit': result.standard_unit,
-                'reference_range': result.reference_range
-            })
+            biomarkers.append(
+                {
+                    "abbreviation": result.abbreviation,
+                    "standard_unit": result.standard_unit,
+                    "reference_range": result.reference_range,
+                }
+            )
     return biomarkers
 
 
@@ -71,7 +76,7 @@ def fetch_biomarker_catalog() -> dict[str, BiomarkerInfo]:
                 Biomarker.abbreviation,
                 Biomarker.id,
                 Unit.symbol,
-                biomarker_units.c.factor
+                biomarker_units.c.factor,
             )
             .join(biomarker_units, biomarker_units.c.biomarker_id == Biomarker.id)
             .join(Unit, biomarker_units.c.unit_id == Unit.id)

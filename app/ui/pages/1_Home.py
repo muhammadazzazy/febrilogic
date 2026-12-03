@@ -42,7 +42,7 @@ if st.session_state.cookies_accepted is None:
 
 if st.session_state.cookies_accepted:
     st.markdown(
-        """#### FebriLogic is a web-based tool based on a novel algorithm that leverages real-world data to assist healthcare professionals in the differential diagnosis of acute febrile illnesses (AFIs). In addition to diagnostic assistance, FebriLogic harnesses the power of AI to provide recommendations for further testing and clinical management procedures. FebriLogic suggests the 3 most probable diagnoses from a list of 10 of the most prevalent AFIs. Its underlying diagnostic model is described in a paper published in *PLOS Digital Health*: [A novel two-layer diagnostic model for the differential diagnosis of acute febrile illnesses](https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001846)."""
+        """FebriLogic is a web-based tool based on a novel algorithm that leverages real-world data to assist healthcare professionals in the differential diagnosis of acute febrile illnesses (AFIs). It suggests the 3 most probable diagnoses from a list of 10 of the most prevalent AFIs. FebriLogic's underlying diagnostic model is described in a paper published in *PLOS Digital Health* titled [A novel two-layer diagnostic model for the differential diagnosis of acute febrile illnesses: Applying analytic hierarchy process and Bayesian-inspired evidence updating to real-world data](https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001846)."""
     )
 
     st.info(
@@ -50,11 +50,11 @@ if st.session_state.cookies_accepted:
         [The American University in Cairo](https://www.aucegypt.edu/)
         to [Professor Dr. Hassan Azzazy](https://www.aucegypt.edu/fac/hassan-azzazy)
         and aims to provide a comprehensive tool
-        for differential diagnosis of acute febrile illnesses.*""",
+        for differential diagnosis of AFIs.*""",
         icon="ℹ️",
     )
     st.markdown(
-        "#### FebriLogic supports the Sustainable Development Goals (SDGs) of the United Nations."
+        "FebriLogic supports the Sustainable Development Goals (SDGs) of the United Nations."
     )
     cols = st.columns(5, gap="small")
     cols[0].image(UN_SDG_3, width=225)

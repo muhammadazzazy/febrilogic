@@ -69,7 +69,7 @@
 
 ## About The Project
 
-[![FebriLogic][febrilogic-screenshot]](https://febrilogic.com)
+[![FebriLogic][febrilogic-homepage]](https://febrilogic.com)
 FebriLogic is a clinical decision support tool that helps healthcare professionals quickly and accurately differentiate between acute febrile illnesses (AFIs). It leverages real-world data and a novel diagnostic algorithm to provide evidence-based insights at the point of care.
 
 <p align="right">(<a href="#febrilogic">back to top</a>)</p>
@@ -432,7 +432,7 @@ Project Link: [https://github.com/muhammadazzazy/febrilogic](https://github.com/
 [linkedin-url]: https://linkedin.com/in/muhammad-azzazy
 [peerlist-shield]: https://img.shields.io/badge/Peerlist-00AA6C?style=for-the-badge&logo=peerlist&logoColor=white
 [peerlist-url]: https://peerlist.io/muhammadazzazy
-[febrilogic-screenshot]: assets/public/images/febrilogic-screenshot.png
+[febrilogic-homepage]: assets/public/images/febrilogic-homepage.png
 [erd]: assets/public/images/febrilogic-erd.png
 [Python]: https://img.shields.io/badge/python-FFE873?style=for-the-badge&logo=python
 [Python-url]: https://python.org

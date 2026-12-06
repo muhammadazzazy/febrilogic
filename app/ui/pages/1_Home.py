@@ -1,15 +1,7 @@
 """Shows the home page."""
 
 import streamlit as st
-from config import (
-    FEBRILOGIC_LOGO,
-    STREAMLIT_BASE_URL,
-    UN_SDG_3,
-    UN_SDG_5,
-    UN_SDG_8,
-    UN_SDG_9,
-    UN_SDG_11,
-)
+from config import FEBRILOGIC_LOGO, STREAMLIT_BASE_URL, TEAM_MEMBER_IMAGES, UN_SDGS
 
 st.set_page_config(
     page_icon=FEBRILOGIC_LOGO, layout="wide", initial_sidebar_state="expanded"
@@ -53,18 +45,24 @@ if st.session_state.cookies_accepted:
         for differential diagnosis of AFIs.*""",
         icon="ℹ️",
     )
-    st.markdown(
-        "FebriLogic supports the Sustainable Development Goals (SDGs) of the United Nations."
-    )
-    cols = st.columns(5, gap="small")
-    cols[0].image(UN_SDG_3, width=225)
-    cols[1].image(UN_SDG_5, width=225)
-    cols[2].image(UN_SDG_8, width=225)
-    cols[3].image(UN_SDG_9, width=225)
-    cols[4].image(UN_SDG_11, width=225)
     st.warning(
         """**Disclaimer**: This application is for research purposes only
            and should not be used for medical diagnosis or treatment.
            Always consult a healthcare professional for medical advice.""",
         icon="⚠️",
     )
+    st.markdown(
+        "FebriLogic supports the [Sustainable Development Goals (SDGs) of the United Nations](https://www.undp.org/sustainable-development-goals)."
+    )
+    cols = st.columns(5, gap="small")
+    for i, (sdg, image) in enumerate(UN_SDGS.items()):
+        cols[i].image(image, width=225)
+
+    st.subheader("Team Members")
+    cols = st.columns(4, gap="small")
+    for i, (image, _) in enumerate(TEAM_MEMBER_IMAGES.values()):
+        cols[i].image(
+            image,
+            width=225,
+            caption=f"[{list(TEAM_MEMBER_IMAGES.keys())[i]}]({list(TEAM_MEMBER_IMAGES.values())[i][1]})",
+        )

@@ -55,8 +55,12 @@ if st.session_state.cookies_accepted:
         "FebriLogic supports the [Sustainable Development Goals (SDGs) of the United Nations](https://www.undp.org/sustainable-development-goals)."
     )
     cols = st.columns(5, gap="small")
-    for i, (sdg, image) in enumerate(UN_SDGS.items()):
-        cols[i].image(image, width=225)
+    for i, (image, url) in enumerate(UN_SDGS.values()):
+        cols[i].image(
+            image,
+            width=225,
+            caption=f"[{list(UN_SDGS.keys())[i]}]({url})",
+        )
 
     st.subheader("Team Members")
     cols = st.columns(4, gap="small")

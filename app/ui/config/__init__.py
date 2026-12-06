@@ -21,7 +21,7 @@ FEBRILOGIC_LOGO: Final[str] = IMAGES_DIR / "febrilogic-logo.svg"
 PAGES_TOML: Final[Path] = Path(__file__).parent.parent / ".streamlit" / "pages.toml"
 
 
-TEAM_MEMBER_IMAGES: Final[dict[str, tuple[str, str]]] = {
+TEAM_MEMBER_IMAGES: Final[dict[str, tuple[Path, str]]] = {
     "Professor Dr. Hassan Azzazy": (
         IMAGES_DIR / "hassan-azzazy-320.webp",
         "https://www.aucegypt.edu/fac/hassan-azzazy",
@@ -40,12 +40,27 @@ TEAM_MEMBER_IMAGES: Final[dict[str, tuple[str, str]]] = {
     ),
 }
 
-UN_SDGS: Final[dict[str, str]] = {
-    "SDG 3": IMAGES_DIR / "sdg-3.png",
-    "SDG 5": IMAGES_DIR / "sdg-5.png",
-    "SDG 8": IMAGES_DIR / "sdg-8.png",
-    "SDG 9": IMAGES_DIR / "sdg-9.png",
-    "SDG 11": IMAGES_DIR / "sdg-11.png",
+UN_SDGS: Final[dict[str, tuple[Path, str]]] = {
+    "Good Health and Well-being": (
+        IMAGES_DIR / "sdg-3.png",
+        "https://www.un.org/sustainabledevelopment/health/",
+    ),
+    "Gender Equality": (
+        IMAGES_DIR / "sdg-5.png",
+        "https://www.un.org/sustainabledevelopment/gender-equality/",
+    ),
+    "Decent Work and Economic Growth": (
+        IMAGES_DIR / "sdg-8.png",
+        "https://www.un.org/sustainabledevelopment/decent-work/",
+    ),
+    "Industry, Innovation and Infrastructure": (
+        IMAGES_DIR / "sdg-9.png",
+        "https://www.un.org/sustainabledevelopment/industry-innovation/",
+    ),
+    "Sustainable Cities and Communities": (
+        IMAGES_DIR / "sdg-11.png",
+        "https://www.un.org/sustainabledevelopment/cities/",
+    ),
 }
 
 

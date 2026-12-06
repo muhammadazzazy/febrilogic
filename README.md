@@ -1,15 +1,15 @@
 <a id="febrilogic"></a>
 
-[![BuyMeACoffee][buymeacoffee-shield]][buymeacoffee-url]
-[![Credly][credly-shield]][credly-url]
+[![Dev][dev-shield]][dev-url]
 [![LinkedIn][linkedin-shield]][linkedin-url]
 [![Peerlist][peerlist-shield]][peerlist-url]
+[![X][x-shield]][x-url]
 
 <!-- PROJECT LOGO -->
 <br />
 <div align="center">
   <a href="https://github.com/muhammadazzazy/febrilogic">
-    <img src="app/ui/assets/febrilogic.png" alt="Logo" width="150" height="150">
+    <img src="assets/public/images/febrilogic-logo.svg" alt="Logo" width="150" height="150">
   </a>
 
   <h3 align="center">FebriLogic</h3>
@@ -424,14 +424,14 @@ Project Link: [https://github.com/muhammadazzazy/febrilogic](https://github.com/
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
 
-[buymeacoffee-shield]: https://img.shields.io/badge/Buy%20Me%20a%20Coffee-yellow?style=for-the-badge&logo=buy-me-a-coffee
-[buymeacoffee-url]: https://www.buymeacoffee.com/muhammadazzazy
-[credly-shield]: https://img.shields.io/badge/Credly-FF6A00?style=for-the-badge&logo=credly&logoColor=white
-[credly-url]: https://www.credly.com/users/muhammadazzazy
+[dev-shield]: https://img.shields.io/badge/DEV-000000?style=for-the-badge&logo=linkedin&logoColor=white
+[dev-url]: https://dev.to/muhammadazzazy
 [linkedin-shield]: https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white
-[linkedin-url]: https://linkedin.com/in/muhammad-azzazy
+[linkedin-url]: https://www.linkedin.com/in/muhammad-azzazy
 [peerlist-shield]: https://img.shields.io/badge/Peerlist-00AA6C?style=for-the-badge&logo=peerlist&logoColor=white
 [peerlist-url]: https://peerlist.io/muhammadazzazy
+[x-shield]: https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white
+[x-url]: https://x.com/Muhamma28153589
 [febrilogic-homepage]: assets/public/images/febrilogic-homepage.png
 [erd]: assets/public/images/febrilogic-erd.png
 [Python]: https://img.shields.io/badge/python-FFE873?style=for-the-badge&logo=python

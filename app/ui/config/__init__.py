@@ -40,26 +40,28 @@ TEAM_MEMBER_IMAGES: Final[dict[str, tuple[Path, str]]] = {
     ),
 }
 
+UN_SDG_BASE_URL: Final[str] = "https://www.un.org/sustainabledevelopment/"
+
 UN_SDGS: Final[dict[str, tuple[Path, str]]] = {
     "Good Health and Well-being": (
         IMAGES_DIR / "sdg-3.png",
-        "https://www.un.org/sustainabledevelopment/health/",
+        f"{UN_SDG_BASE_URL}health/",
     ),
     "Gender Equality": (
         IMAGES_DIR / "sdg-5.png",
-        "https://www.un.org/sustainabledevelopment/gender-equality/",
+        f"{UN_SDG_BASE_URL}gender-equality/",
     ),
     "Decent Work and Economic Growth": (
         IMAGES_DIR / "sdg-8.png",
-        "https://www.un.org/sustainabledevelopment/decent-work/",
+        f"{UN_SDG_BASE_URL}economic-growth/",
     ),
     "Industry, Innovation and Infrastructure": (
         IMAGES_DIR / "sdg-9.png",
-        "https://www.un.org/sustainabledevelopment/industry-innovation/",
+        f"{UN_SDG_BASE_URL}infrastructure-industrialization/",
     ),
     "Sustainable Cities and Communities": (
         IMAGES_DIR / "sdg-11.png",
-        "https://www.un.org/sustainabledevelopment/cities/",
+        f"{UN_SDG_BASE_URL}cities/",
     ),
 }
 

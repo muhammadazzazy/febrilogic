@@ -413,10 +413,9 @@ Project Link: [https://github.com/muhammadazzazy/febrilogic](https://github.com/
 
 ## Acknowledgments
 
-- [Pylint (VS Code Extension)](https://marketplace.visualstudio.com/items?itemName=ms-python.pylint)
-- [Pylance (VS Code Extension)](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance)
-- [autopep8 (VS Code Extension)](https://marketplace.visualstudio.com/items?itemName=ms-python.autopep8)
+- [Choose an Open Source License](https://choosealicense.com)
 - [Img Shields](https://shields.io)
+- [Ruff](https://github.com/astral-sh/ruff)
 - [REST Countries](https://restcountries.com/)
 
 <p align="right">(<a href="#febrilogic">back to top</a>)</p>
